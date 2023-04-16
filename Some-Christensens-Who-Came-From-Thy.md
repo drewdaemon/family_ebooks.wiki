@@ -3,7 +3,8 @@ _Some Christensens Who Came From Thy_ is available as a PDF scan. We are current
 ## Project plan
 - [x] Run OCR on the PDF
 - [ ] Prepare raw result for EPUB conversion
-  - [x] Annotate headings, build dynamic ToC
+  - [x] Annotate headings
+  - [x] Build dynamic ToC
   - [ ] Correct OCR mistakes in the text
   - [ ] Annotate page numbers
 - [ ] Post-conversion tasks
