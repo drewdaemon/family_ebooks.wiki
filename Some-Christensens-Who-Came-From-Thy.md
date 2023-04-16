@@ -1,3 +1,15 @@
+_Some Christensens Who Came From Thy_ is available as a PDF scan. We are currently in the process of converting this PDF to an EPUB.
+
+## Project plan
+- [x] Run OCR on the PDF
+- [ ] Prepare raw result for EPUB conversion
+  - [x] Annotate headings, build dynamic ToC
+  - [ ] Correct OCR mistakes in the text
+  - [ ] Annotate page numbers
+- [ ] Post-conversion tasks
+  - [ ] Add images
+  - [ ] Correct non-textual mistakes (translation, etc)
+
 ## Manual editing process
 We perform this process on computer-generated output of the OCR to
 - annotate headings, quotes, and other features according to [markdown syntax](https://daringfireball.net/projects/markdown/syntax)
