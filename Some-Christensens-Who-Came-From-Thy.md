@@ -1,5 +1,3 @@
-# Some Christensens Who Came from Thy
-
 ## Manual editing process
 We perform this process on computer-generated output of the OCR to
 - annotate headings, quotes, and other features according to [markdown syntax](https://daringfireball.net/projects/markdown/syntax)
