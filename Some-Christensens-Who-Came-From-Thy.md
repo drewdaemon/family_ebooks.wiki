@@ -9,7 +9,7 @@ _Some Christensens Who Came From Thy_ is available as a PDF scan. We are current
   - [ ] Annotate page numbers
 - [ ] Post-conversion tasks
   - [ ] Add images
-  - [ ] Correct non-textual mistakes (translation, etc)
+  - [ ] Correct non-textual mistakes (translations, genealogy, etc)
 
 ## Manual editing process
 We perform this process on computer-generated output of the OCR to
