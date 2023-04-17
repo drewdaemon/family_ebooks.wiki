@@ -49,10 +49,11 @@ Often the OCR has messed this up. Add it back in (5 asterisks).
 
 ### Page number markers
 
-HTML `span` tags have been inserted between each page. Add in the correct page number in place of the `??`.
+HTML `span` tags have been inserted between each page. Add in the correct page number in place of the `??`. Also remove the page number header from the text.
 
 **Example**
-> \<span id="page-??"\>\</span\>
+> \<span id="page-??"\>\</span\>  
+> Emigration 56
 
 **Correction**
 > \<span id="page-56"\>\</span\>
