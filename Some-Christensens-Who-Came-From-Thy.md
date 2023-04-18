@@ -111,5 +111,10 @@ and then must many weep"!
 **Correction**
 > 1,000,000
 
-## Notable corrections
+## Post-processing
+
+### Notable corrections (could add footnotes)
 - Page 67 - the date of Else’s home-christening, from Mar. to Feb.
+
+### Other ideas
+- Use the Danish slash-o in Søren for Soren (Kierkegaard), Ovesø for Oveso (-lake), København for Koberhaven [extra e], Ørum for Orum
