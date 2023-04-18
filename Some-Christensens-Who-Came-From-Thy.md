@@ -111,4 +111,5 @@ and then must many weep"!
 **Correction**
 > 1,000,000
 
-
+## Notable corrections
+- Page 67 - the date of Else’s home-christening, from Mar. to Feb.
