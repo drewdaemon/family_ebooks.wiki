@@ -111,6 +111,21 @@ and then must many weep"!
 **Correction**
 > 1,000,000
 
+### Use HTML entities for special characters
+When we started using special characters directly in the text, they got garbled during EPUB conversion. HTML entities are codes that begin with `&` and end with `;` and represent special characters. These codes survive the conversion process and render correctly in the ebook reader.
+
+Here are a few entities for common characters as a quick reference
+- `&oslash;` for "&oslash;"
+- `&auml;` for "&auml;"
+
+A full reference can be found [here](https://www.toptal.com/designers/htmlarrows/letters/). 
+
+**Example**
+> hjemmendobt
+
+**Correction**
+> hjemmend\&oslash;bt
+
 ## Post-processing
 
 ### Notable corrections (could add footnotes)
