@@ -16,9 +16,19 @@ We perform this process on computer-generated output of the OCR to
 - annotate headings, quotes, and other features according to [markdown syntax](https://daringfireball.net/projects/markdown/syntax)
 - correct mistakes introduced during OCR
 
+### Getting started
+- Download [the PDF of the book](https://github.com/drewdaemon/family_ebooks/blob/main/some_christensens_who_came_from_thy/book.pdf) for reference.
+- If you haven't already gotten an assignment, email Andrew.
+- You will receive your assignment by email in a plain text file `.txt`. You can open this file with your editor of choice.
+- Open the file and make the required corrections (see below), referencing the PDF. 
+  - **Note:** If this is your first time, consider sending Andrew the first few pages you do for feedback so that we can address any misunderstandings or technical issues early.
+- Copy the finished text into an email back to Andrew.
+
+### Required corrections
+
 Besides correcting obvious punctuation and character errors, make the following changes as you're reading through.
 
-### Remove end-of-line hyphens
+#### Remove end-of-line hyphens
 The book was printed with a set number of characters per line which created lots of hyphenations. 
 
 **Example**
@@ -39,7 +49,7 @@ In other cases, there is a hyphen that should exist but happens to land at the e
 > fields and peoples spread out before his very eyes--in  
 > ramparts of long-idle fortresses; settlements of
 
-### Add missing dividers
+#### Add missing dividers
 
 In some places, the book includes a divider that looks like this.
 
@@ -47,7 +57,7 @@ In some places, the book includes a divider that looks like this.
 
 Often the OCR has messed this up. Add it back in (5 asterisks).
 
-### Page number markers
+#### Page number markers
 
 HTML `span` tags have been inserted between each page. Add in the correct page number in place of the `??`. Also remove the page number header from the text.
 
@@ -91,7 +101,7 @@ Or if it is above a title, move it directly below
 <span id="page-??"></span>
 ```
 
-### Handle quotations
+#### Handle quotations
 Once in awhile an indented quote is included (for example at the first of a chapter).
 
 Annotate the quote according to markdown syntax (start with `>` to begin a quote and denote line breaks with a `<br>`)
@@ -111,7 +121,7 @@ and then must many weep"!
 **Correction**
 > 1,000,000
 
-### Use HTML entities for special characters
+#### Use HTML entities for special characters
 When we started using special characters directly in the text, they got garbled during EPUB conversion. HTML entities are codes that begin with `&` and end with `;` and represent special characters. These codes survive the conversion process and render correctly in the ebook reader.
 
 Here are a few entities for common characters as a quick reference
