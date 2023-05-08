@@ -77,11 +77,9 @@ some line
 some line
 ```
 
-**Correction**
+**Correction** (notice the space)
 ```
-some line
-<span id="page-??"></span>
-some line
+some line<span id="page-??"></span> some line
 ```
 
 Or if it is above a title, move it directly below
