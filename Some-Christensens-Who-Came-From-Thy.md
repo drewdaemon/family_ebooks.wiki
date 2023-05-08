@@ -28,26 +28,24 @@ We perform this process on computer-generated output of the OCR to
 
 Besides correcting obvious punctuation and character errors, make the following changes as you're reading through.
 
-#### Remove end-of-line hyphens
-The book was printed with a set number of characters per line which created lots of hyphenations. 
+#### Remove newlines in paragraphs
+The book was printed with a set number of characters per line which created lots of newlines and many hyphenations. Remove these newlines and hyphens so that each paragraph is a single line of text (its fine if it wraps in your editor).
 
 **Example**
 > to consign it to the flames of a bonfire already con-  
 suming other discarded rubbish. But something
 
 **Correction**
-> to consign it to the flames of a bonfire already consuming  
-> other discarded rubbish. But something
+> to consign it to the flames of a bonfire already consuming other discarded rubbish. But something
 
-In other cases, there is a hyphen that should exist but happens to land at the end of the line. If this isn't corrected, the ebook will have an extra space in it.
+In other cases, there is a hyphen that should exist but happens to land at the end of the line.
 
 **Example with an M-dash**
 > fields and peoples spread out before his very eyes--  
 > in ramparts of long-idle fortresses; settlements of
 
 **Correction**
-> fields and peoples spread out before his very eyes--in  
-> ramparts of long-idle fortresses; settlements of
+> fields and peoples spread out before his very eyes--in ramparts of long-idle fortresses; settlements of
 
 #### Add missing dividers
 
