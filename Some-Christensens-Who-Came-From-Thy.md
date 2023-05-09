@@ -141,6 +141,8 @@ A full reference can be found [here](https://www.toptal.com/designers/htmlarrows
 
 ### Notable corrections (could add footnotes)
 - Page 67 - the date of Else’s home-christening, from Mar. to Feb.
+- Page 311 - possible footnote: `Note: In the translation of the letter on p. 311, one son, Johannes, was accidentally omitted and his birth date assigned to the next oldest, Hans Tausen.  It should read, "Hans Tausen M. Skaarup, born 1 Feb 1877; Johannes M. Skaarup, born 28 July 1878."  This omission has been corrected here.  (The middle initial M. of the original has been expanded to Mikkelsen for each child.)`
+
 
 ### Other ideas
 - Use the Danish slash-o in Søren for Soren (Kierkegaard), Ovesø for Oveso (-lake), København for Koberhaven [extra e], Ørum for Orum
