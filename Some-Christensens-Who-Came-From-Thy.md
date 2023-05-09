@@ -24,9 +24,13 @@ We perform this process on computer-generated output of the OCR to
   - **Note:** If this is your first time, consider sending Andrew the first few pages you do for feedback so that we can address any misunderstandings or technical issues early.
 - Copy the finished text into an email back to Andrew.
 
+### General guidelines
+- One space after periods (not two)
+- Correct obvious punctuation, capitalization, and spelling errors
+
 ### Required corrections
 
-Besides correcting obvious punctuation and character errors, make the following changes as you're reading through.
+Make the following changes as you're reading through.
 
 #### Remove newlines in paragraphs
 The book was printed with a set number of characters per line which created lots of newlines and many hyphenations. Remove these newlines and hyphens so that each paragraph is a single line of text (its fine if it wraps in your editor).
