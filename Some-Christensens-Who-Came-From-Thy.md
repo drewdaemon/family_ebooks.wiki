@@ -126,6 +126,7 @@ When we started using special characters directly in the text, they got garbled 
 
 Here are a few entities for common characters as a quick reference
 - `&oslash;` for "&oslash;"
+- `&Oslash;` for "&Oslash;" 
 - `&auml;` for "&auml;"
 - `&frac12;` for "&frac12;"
 
