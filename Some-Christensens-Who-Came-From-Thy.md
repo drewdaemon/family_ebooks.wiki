@@ -27,6 +27,7 @@ We perform this process on computer-generated output of the OCR to
 ### General guidelines
 - One space after periods (not two)
 - Correct obvious punctuation, capitalization, and spelling errors
+- For photo pages, don't worry about doing any editing except adding the correct page numbers to the `<span>` tags. Usually these page numbers have a letter at the end. For example `<span id="page-14a"></span>`.
 
 ### Required corrections
 
