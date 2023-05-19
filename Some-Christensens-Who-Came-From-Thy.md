@@ -144,7 +144,8 @@ A full reference can be found [here](https://www.toptal.com/designers/htmlarrows
 ### Notable corrections (could add footnotes)
 - Page 67 - the date of Else’s home-christening, from Mar. to Feb.
 - Page 311 - possible footnote: `Note: In the translation of the letter on p. 311, one son, Johannes, was accidentally omitted and his birth date assigned to the next oldest, Hans Tausen.  It should read, "Hans Tausen M. Skaarup, born 1 Feb 1877; Johannes M. Skaarup, born 28 July 1878."  This omission has been corrected here.  (The middle initial M. of the original has been expanded to Mikkelsen for each child.)`
-- Page 140, p. 2 - possible footnote: `"Actually, Niels Christian's birth (23 Apr 1853) and christening in church two days later does appear in the Gettrup parish register (1849-73, p. 8), as do his death (21 Sep) and burial (2 Oct, p. 102).  Karen did, however, deliver a stillborn male child the following Apr 5th (p. 8).  It may be that they had intended to name this child, if a boy, after the infant Niels Christian who had died a few months earlier and therefore thought of this stillborn child as a second Niels Christian."`
+- Page 140, p. 2 - possible footnote: `"Actually, Niels Christian's birth (23 Apr 1853) as well as his christening in church two days later do appear in the Gettrup parish register (1849-73, p. 8), as do his death (21 Sep) and burial (2 Oct, p. 102).  Karen did, however, deliver a stillborn male child the following Apr 5th (p. 8).  It may be that they had intended to name this child, if a boy, after the infant Niels Christian who had died a few months earlier and therefore thought of this stillborn child as a second Niels Christian. "`
+- Page 145 - mention that Ole Lukøye is a H. C. Andersen tale
 
 
 ### Other ideas
