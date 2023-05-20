@@ -150,3 +150,4 @@ A full reference can be found [here](https://www.toptal.com/designers/htmlarrows
 
 ### Other ideas
 - Use the Danish slash-o in Søren for Soren (Kierkegaard), Ovesø for Oveso (-lake), København for Koberhaven [extra e], Ørum for Orum
+- Standardize LDS vs L. D. S.
