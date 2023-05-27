@@ -153,3 +153,4 @@ A full reference can be found [here](https://www.toptal.com/designers/htmlarrows
 - Standardize LDS vs L. D. S.
 - Standardize block vs inline quotes.
 - Format poetry
+- Add page number support
