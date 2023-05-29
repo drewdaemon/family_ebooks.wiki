@@ -130,6 +130,7 @@ Here are a few entities for common characters as a quick reference
 - `&Oslash;` for "&Oslash;" 
 - `&auml;` for "&auml;"
 - `&frac12;` for "&frac12;"
+- `&cent;` for "&cent;"
 
 A full reference can be found [here](https://www.toptal.com/designers/htmlarrows/letters/). 
 
