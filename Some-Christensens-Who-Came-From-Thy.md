@@ -102,18 +102,18 @@ Or if it is above a title, move it directly below
 <span id="page-??"></span>
 ```
 
-#### Handle quotations
-Once in awhile an indented quote is included (for example at the first of a chapter).
+#### Handle block quotations
+Once in awhile an indented (block) quote is included (for example at the first of a chapter).
 
-Annotate the quote according to markdown syntax (start with `>` to begin a quote and denote line breaks with a `<br>`)
+Annotate the quote according to markdown syntax (start with `>` to begin a quote and denote line breaks with a `<br>`). Also, remove the quotation marks since the quote is implied by the indentation.
 
 ```
-> "The ladies stood in Highloft <br>
+> The ladies stood in Highloft <br>
 their lord's return to see <br>
 But every steed with blood was red, <br>
 and empty each saddle-tree. <br>
 The Knights bore out their shields <br>
-and then must many weep"!
+and then must many weep!
 ```
 ### Remove extra spaces in large numbers
 **Example**
